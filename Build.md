@@ -16,7 +16,7 @@ Projects for Visual and Borland can be found in the `adm` subdirectory.
 * Tested on Debian GNU/Linux 64-bits, but other distributions should also work.
 
 ```sh
-autoreconf -i
+autoreconf -fi
 mkdir build
 cd build
 ../configure --prefix=$HOME/OCE \
