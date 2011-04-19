@@ -1,0 +1,3 @@
+If you are interested by OCE, you may first present yourself at our [mailing list](http://groups.google.com/group/oce-dev/about) at googlegroups to explain your field of interest.  We use [github](http://github.com) to host our development.  We are fairly liberal when accepting contributions into our [git repository](https://github.com/tpaviot/oce/), thus create an account on [github](http://github.com) and request for write access if you want to contribute.
+
+We also use the [issue tracker](https://github.com/tpaviot/oce/issues) provided by github, this helps tracking changes which should not be forgotten. Feel free to file bugs there, or send a message to our [mailing-list](http://groups.google.com/group/oce-dev/about) if you have comments.
