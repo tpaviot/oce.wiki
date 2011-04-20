@@ -4,7 +4,9 @@ Welcome to the oce wiki!
 * [[Download]]
 * [[Build]]
 * [[Contribute]]
+* [[Roadmap]]
 
 ## Other OpenCASCADE related resources
 
-Wikidot OpenCASCADE wiki: [[http://opencascade.wikidot.com/]]
+* [OpenCASCADE forum](http://www.opencascade.org/org/forum/)
+* Wikidot OpenCASCADE wiki: [[http://opencascade.wikidot.com/]]
