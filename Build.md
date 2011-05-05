@@ -10,12 +10,13 @@ Projects for Visual and Borland can be found in the `adm` subdirectory.
 
 ## Mac OS
 
-* Tested on Mac OS X 10.6.
+* Tested on Mac OS X 10.6 with Autotools.
 
 ## Linux
 
 * Tested on Debian GNU/Linux 64-bits, but other distributions should also work.
 
+With Autotools
 ```sh
 autoreconf -fi
 mkdir build
@@ -27,4 +28,17 @@ cd build
     --with-gl2ps=/usr
 make
 make install
+```
+
+With CMake
+```sh
+mkdir build
+cd build
+cmake -DOCE_INSTALL_PREFIX:PATH=$HOME/OCE  \
+    -DOCE_WITH_FREEIMAGE:BOOL=ON \
+    -DOCE_WITH_GL2PS:BOOL=ON \
+    -DOCE_DRAW:BOOL=ON \
+    ..
+make
+make install/strip
 ```
