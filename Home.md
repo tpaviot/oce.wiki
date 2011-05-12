@@ -6,6 +6,9 @@ Welcome to the oce wiki!
 * [[Contribute]]
 * [[Roadmap]]
 
+## Developer related informations
+* [[Warning Tags]] , to be used when fixing warnings
+
 ## Other OpenCASCADE related resources
 
 * [OpenCASCADE forum](http://www.opencascade.org/org/forum/)
