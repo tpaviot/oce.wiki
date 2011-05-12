@@ -1,5 +1,4 @@
-Always put [warning-fix] as first line of commit.
-Then put a tag describing the warning, using one from the list below ( or add a new one).
+Always put a tag describing the warning, using one from the list below ( or add a new one).
 
 [implicit-conversion-from-wider-type]  
 Fixes warnings like 'conversion' conversion from 'type1' to 'type2', possible loss of data 
