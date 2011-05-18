@@ -29,3 +29,7 @@ Fixes warnings like : local symbol 'name' imported
 ***
 [unused-local-var]  
 Fixes warnings like : unused local variable 'name' or 'name' initialized but never used
+***
+[printf-format-mismatch]  
+Fixes warnings like : format ‘%d’ expects argument of type ‘int’, but argument 1 has type ‘Standard_Size’
+***
