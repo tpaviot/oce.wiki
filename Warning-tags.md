@@ -1,35 +1,35 @@
-Always put a tag describing the warning, using one from the list below ( or add a new one).
+Always put a tag describing the warning, using one from the list below (or add a new one).  All tags are prefixed by [warning-fix] in order to make clear that those commits are related to compiler warning fixes. 
 
-[implicit-conversion-from-wider-type]  
+[warning-fix][implicit-conversion-from-wider-type]  
 Fixes warnings like 'conversion' conversion from 'type1' to 'type2', possible loss of data 
 ***
-[signed-unsigned-mismatch]  
+[warning-fix][signed-unsigned-mismatch]  
 Fixes warning like 'expression' : signed/unsigned mismatch  
 ***
-[unused-function]  
+[warning-fix][unused-function]  
 Fixes warnings like : unused static local function  
 ***
-[unreachable-code]  
+[warning-fix][unreachable-code]  
 Fixes unreachable code warnings  
 ***
-[empty-conditional-body]  
+[warning-fix][empty-conditional-body]  
 Fixes warning like : found ';' after conditional instruction. Is what you want?  
   
 Cases like   
 if (a);  
 ***
-[uninitialized-var]  
+[warning-fix][uninitialized-var]  
 Fixes warnings like : (potentially) uninitialized local variable 'name' used  
 ***
-[assignment-in-conditional-expression]  
+[warning-fix][assignment-in-conditional-expression]  
 Fixes warnings like : assignment in conditional expression  
 ***
-[linker-warnings]  
+[warning-fix][linker-warnings]  
 Fixes warnings like : local symbol 'name' imported  
 ***
-[unused-local-var]  
+[warning-fix][unused-local-var]  
 Fixes warnings like : unused local variable 'name' or 'name' initialized but never used
 ***
-[printf-format-mismatch]  
+[warning-fix][printf-format-mismatch]  
 Fixes warnings like : format ‘%d’ expects argument of type ‘int’, but argument 1 has type ‘Standard_Size’
 ***
