@@ -1,4 +1,4 @@
-Welcome to the oce wiki!
+Welcome to the OCE wiki!
 
 ## Pages on this wiki
 * [[Download]]
@@ -7,9 +7,9 @@ Welcome to the oce wiki!
 * [[Roadmap]]
 
 ## Developer related informations
-* [[Warning Tags]] , to be used when fixing warnings
-* [[Git Workflow]]
-* [[Todo Notes]] Generic notes on what needs to be analized or implemented
+* [[Warning Tags]] to be used when fixing warnings
+* A description of our [[Git Workflow]] 
+* [[Todo Notes]] Generic notes on what needs to be analyzed or implemented
 
 ## Other OpenCASCADE related resources
 
