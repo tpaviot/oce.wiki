@@ -9,9 +9,9 @@ MSVC package related:
 * Pack a complete installer (with Inno Setup?)
 * Put complete build instructions?
 * Interaction between static libs and external depends
+* NMake generator
 
 Documentation:
 
 * Restore doxygen documentation and package it
-
 
