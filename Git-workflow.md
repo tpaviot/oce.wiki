@@ -20,7 +20,7 @@ You may also create local branches on your harddisk without pushing them on gith
 
 When a developer believes that her branch is ready to be merged into master, she first renames her branch by replacing her own prefix by `review/`, logs into [[https://github.com/tpaviot/oce]], switches to this new branch, and eventually performs a "Pull Request" by clicking on the top-right button.  All OCE developers are then notified of this request, and will comment it.  There are mostly three possibilities:
 
-1. Branch looks good and can be merged as is.  Developers then usually write `+1`as a shorthand.
+1. Branch looks good and can be merged as is.  Developers then usually write `+1` as a shorthand.
 2. Branch looks good, but could be improved by slight changes.  Comment is usually in the form `+1, but please rename variable foo into something more meaningful`.
 3. Branch has problems and should not be merged.  Then the request will be cancelled and you have to rename your branch to make it a private branch again.
 
