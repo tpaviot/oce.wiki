@@ -10,6 +10,7 @@ MSVC package related:
 * Put complete build instructions?
 * Interaction between static libs and external depends
 * NMake generator
+* Version information in DLLs and EXEs
 
 Documentation:
 
