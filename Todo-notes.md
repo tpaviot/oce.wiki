@@ -11,6 +11,7 @@ MSVC package related:
 * Interaction between static libs and external depends
 * NMake generator
 * Version information in DLLs and EXEs
+* Test precompiled headers for packages that have many toolkit dependencies
 
 Documentation:
 
