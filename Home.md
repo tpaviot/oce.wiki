@@ -10,6 +10,7 @@ Welcome to the OCE wiki!
 * [[Warning Tags]] to be used when fixing warnings
 * A description of our [[Git Workflow]] 
 * [[Todo Notes]] Generic notes on what needs to be analyzed or implemented
+* How to manage a [[Release Cycle]]
 
 ## Other OpenCASCADE related resources
 
