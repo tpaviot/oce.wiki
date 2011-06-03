@@ -16,6 +16,14 @@ There is no restriction on private branches, developers can do what they want.  
 
 You may also create local branches on your harddisk without pushing them on github, these branches are then really private, but the main problem is that someone else may implement different changes without knowing of your work, and this will likely cause conflicts.  Thus it is better to always push on github, even if it is unstable and must not be merged as is.
 
+## Shared Branches
+When many developers want to focus on a common task , a shared branch can be created with a `shared/` prefix. In this case, some rules should be followed to avoid conflicts and other problems with the local branches:
+
+1. Do not rebase. Use merges instead if you want the branch to stay in sync with the master.
+2. Push changes as soon as possible. This will reduce possible conflicts.
+
+Developer should syncronize the work using the oce-dev mailing list. When all the involved developers feel confortable with the changes, the branch can be renamed and a pull request can be opened (see below).
+
 ## Merges
 
 When a developer believes that her branch is ready to be merged into master, she first renames her branch by replacing her own prefix by `review/`, logs into [[https://github.com/tpaviot/oce]], switches to this new branch, and eventually performs a "Pull Request" by clicking on the top-right button.  All OCE developers are then notified of this request, and will comment it.  There are mostly three possibilities:
@@ -25,3 +33,4 @@ When a developer believes that her branch is ready to be merged into master, she
 3. Branch has problems and should not be merged.  Then the request will be cancelled and you have to rename your branch to make it a private branch again.
 
 Hopefully after a few days several developers have given their opinion and your branch will be processed.  Of course, all developers are encouraged to review branches of other developers.
+
