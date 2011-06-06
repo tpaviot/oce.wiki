@@ -7,10 +7,7 @@ MSVC package related:
 * Include examples as optional components
 * Find a way to automatically install external library binaries, analize old 3rdparty folder usage
 * Pack a complete installer (with Inno Setup?)
-* Put complete build instructions?
 * Interaction between static libs and external depends
-* NMake generator
-* Version information in DLLs and EXEs
 * Test precompiled headers for packages that have many toolkit dependencies
 
 Documentation:
