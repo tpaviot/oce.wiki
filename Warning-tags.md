@@ -36,5 +36,8 @@ Fixes warnings like : format ‘%d’ expects argument of type ‘int’, but ar
 `[warning-fix][deprecated-conversion-from-string]`
 Fixes warnings like: deprecated conversion from string constant to 'char*'
 ***
-`[warning-fix][const_standard_cstring]`
-Fixes warnings where const Standard_CString is used instead of just Standard_CString
+`[warning-fix][const_standard_cstring]`  
+Fixes warnings where const Standard_CString is used instead of just Standard_CString  
+***
+`[warning-fix][remove_deprecated_functions]`  
+Fixed warnings by removing deprecated functions
