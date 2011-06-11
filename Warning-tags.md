@@ -33,3 +33,8 @@ Fixes warnings like : unused local variable 'name' or 'name' initialized but nev
 `[warning-fix][printf-format-mismatch]`  
 Fixes warnings like : format ‘%d’ expects argument of type ‘int’, but argument 1 has type ‘Standard_Size’
 ***
+`[warning-fix][deprecated-conversion-from-string]`
+Fixes warnings like: deprecated conversion from string constant to 'char*'
+***
+`[warning-fix][const_standard_cstring]`
+Fixes warnings where const Standard_CString is used instead of just Standard_CString
