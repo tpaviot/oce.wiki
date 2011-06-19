@@ -40,7 +40,10 @@ Fixes warnings like: deprecated conversion from string constant to 'char*'
 Fixes warnings where const Standard_CString is used instead of just Standard_CString  
 ***
 `[warning-fix][remove-deprecated-functions]`  
-Fixed warnings by removing deprecated functions  
+Fixes warnings by removing deprecated functions  
 ***
 `[warning-fix][old-declarators]`  
-Fixed warnings when functions used old-style C declarators
+Fixes warnings when functions used old-style C declarators
+***
+`[warning-fix][function-never-returns]`  
+Fixes warnings like 'function doesn't return a value' in one or more code-paths
