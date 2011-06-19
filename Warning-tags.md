@@ -33,7 +33,7 @@ Fixes warnings like : unused local variable 'name' or 'name' initialized but nev
 `[warning-fix][printf-format-mismatch]`  
 Fixes warnings like : format ‘%d’ expects argument of type ‘int’, but argument 1 has type ‘Standard_Size’
 ***
-`[warning-fix][deprecated-conversion-from-string]`
+`[warning-fix][deprecated-conversion-from-string]`  
 Fixes warnings like: deprecated conversion from string constant to 'char*'
 ***
 `[warning-fix][const-standard-cstring]`  
@@ -43,7 +43,10 @@ Fixes warnings where const Standard_CString is used instead of just Standard_CSt
 Fixes warnings by removing deprecated functions  
 ***
 `[warning-fix][old-declarators]`  
-Fixes warnings when functions used old-style C declarators
+Fixes warnings when functions used old-style C declarators  
 ***
 `[warning-fix][function-never-returns]`  
-Fixes warnings like 'function doesn't return a value' in one or more code-paths
+Fixes warnings like 'function doesn't return a value' in one or more code-paths  
+***
+`[warning-fix][invalid-enum-value-in-switch]`  
+Fixes warnings where an invalid value is used in a switch of an enum value  
