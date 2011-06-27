@@ -4,7 +4,7 @@ This page contains release notes for each version released. Please add notes of 
 
 This release focused on improving code quality and the cmake build system.
 
-- CPack support : DEB,RPM and MacOsX package generation
+- CPack support : including DEB,RPM and MacOsX package generation
 - CTest support : initial infrastructure to develop unit tests using googletest and CTest. Actually working in Linux and MacOsX.  
 - CDash support : go to http://my.cdash.org/index.php?project=OCE to see the status of the tests on various platforms 
 - Fixed many compiler warnings: this allows to have a cleaner compilation and also helped in finding some bugs. Probably many of the annoying MSVC CRT debug error windows are also gone.  
