@@ -5,7 +5,7 @@ Welcome to the OCE wiki!
 * [[Build]]
 * [[Contribute]]
 * [[Roadmap]]
-* [[Release-Notes]]
+* [[Release Notes]]
 
 ## Developer related informations
 * [[Warning Tags]] to be used when fixing warnings
