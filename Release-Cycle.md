@@ -11,6 +11,7 @@
 * Update the [[Roadmap]]
 * Check that all issues targeted to this milestone are fixed
 * Stop development at least one week before the due date to focus on fixing bugs
+* Fix version numbers at the top of `CMakeLists.txt`
 * Tag release candidates and ask on `oce-dev` for tests
 
 ## Release
