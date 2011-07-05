@@ -26,3 +26,4 @@ When a developer believes that her branch is ready to be merged into master, she
 
 Hopefully after a few days several developers have given their opinion and your branch will be processed.  Of course, all developers are encouraged to review branches of other developers.
 
+After the merge , update the Release Notes page in the Wiki, adding a descriptive entry of the work done in the branch.
