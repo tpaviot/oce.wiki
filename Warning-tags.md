@@ -30,6 +30,9 @@ Fixes warnings in constructors where members are not initialized in the same ord
 `[warning-fix][linker-warnings]`  
 Fixes warnings like : local symbol 'name' imported  
 ***
+`[warning-fix][logical-op-parentheses]`  
+GCC and Clang report a warning about constructs like `A || B && C` because, even if operator precedence is well specified in C standard, this is error prone and user may be wrong.  One has to write `A || (B && C)` to silence these warnings
+***
 `[warning-fix][old-declarators]`  
 Fixes warnings when functions used old-style C declarators  
 ***
