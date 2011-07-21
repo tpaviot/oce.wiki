@@ -1,16 +1,13 @@
 Always put a tag describing the warning, using one from the list below (or add a new one).  All tags are prefixed by `[warning-fix]` in order to make clear that those commits are related to compiler warning fixes. 
 
-`[warning-fix][implicit-conversion-from-wider-type]`  
-Fixes warnings like 'conversion' conversion from 'type1' to 'type2', possible loss of data 
+`[warning-fix][assignment-in-conditional-expression]`  
+Fixes warnings like : assignment in conditional expression  
 ***
-`[warning-fix][signed-unsigned-mismatch]`  
-Fixes warning like 'expression' : signed/unsigned mismatch  
+`[warning-fix][const-standard-cstring]`  
+Fixes warnings where const Standard_CString is used instead of just Standard_CString  
 ***
-`[warning-fix][unused-function]`  
-Fixes warnings like : unused static local function  
-***
-`[warning-fix][unreachable-code]`  
-Fixes unreachable code warnings  
+`[warning-fix][deprecated-conversion-from-string]`  
+Fixes warnings like: deprecated conversion from string constant to 'char*'
 ***
 `[warning-fix][empty-conditional-body]`  
 Fixes warning like : found ';' after conditional instruction. Is what you want?  
@@ -18,35 +15,38 @@ Fixes warning like : found ';' after conditional instruction. Is what you want?
 Cases like   
 if (a);  
 ***
-`[warning-fix][uninitialized-var]`  
-Fixes warnings like : (potentially) uninitialized local variable 'name' used  
+`[warning-fix][function-never-returns]`  
+Fixes warnings like 'function doesn't return a value' in one or more code-paths  
 ***
-`[warning-fix][assignment-in-conditional-expression]`  
-Fixes warnings like : assignment in conditional expression  
+`[warning-fix][implicit-conversion-from-wider-type]`  
+Fixes warnings like 'conversion' conversion from 'type1' to 'type2', possible loss of data 
+***
+`[warning-fix][invalid-enum-value-in-switch]`  
+Fixes warnings where an invalid value is used in a switch of an enum value
 ***
 `[warning-fix][linker-warnings]`  
 Fixes warnings like : local symbol 'name' imported  
 ***
-`[warning-fix][unused-local-var]`  
-Fixes warnings like : unused local variable 'name' or 'name' initialized but never used
+`[warning-fix][old-declarators]`  
+Fixes warnings when functions used old-style C declarators  
 ***
 `[warning-fix][printf-format-mismatch]`  
 Fixes warnings like : format ‘%d’ expects argument of type ‘int’, but argument 1 has type ‘Standard_Size’
 ***
-`[warning-fix][deprecated-conversion-from-string]`  
-Fixes warnings like: deprecated conversion from string constant to 'char*'
-***
-`[warning-fix][const-standard-cstring]`  
-Fixes warnings where const Standard_CString is used instead of just Standard_CString  
-***
 `[warning-fix][remove-deprecated-functions]`  
 Fixes warnings by removing deprecated functions  
 ***
-`[warning-fix][old-declarators]`  
-Fixes warnings when functions used old-style C declarators  
+`[warning-fix][signed-unsigned-mismatch]`  
+Fixes warning like 'expression' : signed/unsigned mismatch  
 ***
-`[warning-fix][function-never-returns]`  
-Fixes warnings like 'function doesn't return a value' in one or more code-paths  
+`[warning-fix][uninitialized-var]`  
+Fixes warnings like : (potentially) uninitialized local variable 'name' used  
 ***
-`[warning-fix][invalid-enum-value-in-switch]`  
-Fixes warnings where an invalid value is used in a switch of an enum value  
+`[warning-fix][unreachable-code]`  
+Fixes unreachable code warnings  
+***
+`[warning-fix][unused-function]`  
+Fixes warnings like : unused static local function  
+***
+`[warning-fix][unused-local-var]`  
+Fixes warnings like : unused local variable 'name' or 'name' initialized but never used
