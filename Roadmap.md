@@ -1,7 +1,8 @@
-* OCE 0.5.0 - no date planned  
-This version will contain incompatible API changes.
+* OCE 0.5.0 - release planned on August, 1st 2011  
+Merge OCCT 6.5.1 changes, add TBB malloc support, more warning removals.
+Warning : This version will contain incompatible API changes.
 
-* OCE 0.4.0 - release on July, 1st 2011
+* OCE 0.4.0 - released on July, 1st 2011
 QA aspects : warnings removal, cppcheck issues, CTest
 
 * OCE 0.3.0 - released on June, 1st 2011  
