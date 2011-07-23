@@ -1,5 +1,11 @@
 This page contains release notes for each version released. Please add notes of the current version on the top of the page.
 
+### Versione 0.5.0 - in development
+
+This release will include OCCT 6.5.1 , ....
+
+ * (Merged OCCT 6.5.1)
+
 ### Version 0.4.0 - July 2011
 
 This release focused on improving code quality and the cmake build system.
