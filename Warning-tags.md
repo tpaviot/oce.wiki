@@ -56,3 +56,6 @@ Fixes warnings like : unused static local function
 ***
 `[warning-fix][unused-local-var]`  
 Fixes warnings like : unused local variable 'name' or 'name' initialized but never used
+***
+`[warning-fix][missing-operators]`  
+When you define a class with a placement new operator without the corresponding delete one, the compiler complains. Also it complains when there's a const member without an assignment operator.
