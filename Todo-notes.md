@@ -7,8 +7,10 @@ MSVC package related:
 * Include examples as optional components
 * Find a way to automatically install external library binaries, analize old 3rdparty folder usage
 * Pack a complete installer (with Inno Setup?)
-* Interaction between static libs and external depends
+* Interaction between static libs and external depends 
+* Make sure TKOpenGL works when using static libs
 * Test precompiled headers for packages that have many toolkit dependencies
+* Rewrite __try __finally __leave code 
 
 Documentation:
 
