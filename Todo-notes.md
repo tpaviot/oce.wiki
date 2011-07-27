@@ -10,7 +10,6 @@ MSVC package related:
 * Interaction between static libs and external depends 
 * Make sure TKOpenGL works when using static libs
 * Test precompiled headers for packages that have many toolkit dependencies
-* Rewrite __try __finally __leave code 
 
 Documentation:
 
