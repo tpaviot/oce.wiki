@@ -21,8 +21,8 @@ Fixes warnings like 'function doesn't return a value' in one or more code-paths
 `[warning-fix][implicit-conversion-from-wider-type]`  
 Fixes warnings like 'conversion' conversion from 'type1' to 'type2', possible loss of data 
 ***
-`[warning-fix][implicit-conversion-from-wider-type]`  
-Fixes warnings like 'conversion' conversion from 'type1' to 'type2', possible loss of data 
+`[warning-fix][implicit-bool-conversion]`  
+Fixes warnings like implicit 'conversion' conversion from 'type1' to 'bool' (performance warning)
 ***
 `[warning-fix][initialization-order]`  
 Fixes warnings in constructors where members are not initialized in the same order as they are declared
