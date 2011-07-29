@@ -1,0 +1,4 @@
+`PythonOCC <code.google.com/p/pythonocc>`_
+`HeeksCAD <http://code.google.com/p/heekscad>`_
+`IfcOpenShell <http://ifcopenshell.org/>`_
+
