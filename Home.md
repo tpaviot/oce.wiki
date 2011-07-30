@@ -6,7 +6,7 @@ Welcome to the OCE wiki!
 * [[Contribute]]
 * [[Roadmap]]
 * [[Release Notes]]
-
+* [[OCE based projects]]
 ## Developer related informations
 * [[Warning Tags]] to be used when fixing warnings
 * A description of our [[Git Workflow]] 
