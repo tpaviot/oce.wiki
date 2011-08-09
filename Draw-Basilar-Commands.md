@@ -1,28 +1,35 @@
-Some basic draw commands that can be used to test an installation and 3party libs
+Some basic draw commands that can be used to test an installation and 3rd party libs
 
     pload ALL
+    # launch a 3D viewer
     vinit
-    # create a simple shape or restore some from disk, e.g.
+    # create a simple shape (e.g. a box)
     box b 10 20 30 # creates a box
-    restore myfile.brep b # loads a BRep file and names a variable b
+    # ... or load it from a BRep file into a named variable
+    restore myfile.brep b
+    # display shape in the 3D view
     vdisplay b
-    vsetdispmode b 1 # sets shading
-    vfit # fits
-    
-    now to test:
-    vcolorscale # this will draw a color scale which internally uses fonts
-    so it will touch ftgl and hence FreeType
-    
-    vexport myfile.pdf #or other extensions, e.g. ps, svg,... - this will
-    test gl2ps
-    
-    vdump myfile.png # or other extensions, e.g. bmp, jpg, ... - this will
-    test FreeImage
-    
-    vrecord <parameters> # see ViewerTest_Avicommands.cxx for details on
-    usage - this will test avi output
+    # set shading
+    vsetdispmode b 1
+    # scale objects to fit on the window
+    vfit
 
-for any command you can type:
+Now to test advanced features:
+
+    # this will draw a color scale which internally uses fonts
+    # so it will touch ftgl and hence FreeType
+    vcolorscale 
+    
+    # export uses gl2ps, extensions can be PS, PDF, SVG, ...
+    vexport myfile.pdf PDF
+    
+    # dump image to disk to test FreeImage
+    vdump myfile.png
+    
+    # AVI output available only on MS Windows,
+    #  see ViewerTest_Avicommands.cxx for details on usage
+    vrecord <parameters>
+
+For any command one can type:
+
     help <command> (e.g. help vexport)
-and sometimes the command without parameters to get more usage
-details.
