@@ -26,8 +26,8 @@ Now to test advanced features:
     # dump image to disk to test FreeImage
     vdump myfile.png
     
-    # AVI output available only on MS Windows,
-    #  see ViewerTest_Avicommands.cxx for details on usage
+    # AVI output available only on MS Windows, see
+    # ViewerTest_Avicommands.cxx for details on usage
     vrecord <parameters>
 
 For any command one can type:
