@@ -11,26 +11,12 @@ Projects for Visual and Borland can be found in the `adm` subdirectory.
 ## Mac OS
 
 * Tested on Mac OS X 10.6 with Autotools.
+* Instructions for linux apply for osx
 
 ## Linux
 
 * Tested on Debian GNU/Linux 64-bits, but other distributions should also work.
 
-With Autotools
-```sh
-autoreconf -fi
-mkdir build
-cd build
-../configure --prefix=$HOME/OCE \
-    --with-freetype=/usr \
-    --with-ftgl=/usr \
-    --with-freeimage=/usr \
-    --with-gl2ps=/usr
-make
-make install
-```
-
-With CMake
 ```sh
 mkdir build
 cd build
