@@ -4,7 +4,7 @@ Some basic draw commands that can be used to test an installation and 3rd party 
     # launch a 3D viewer
     vinit
     # create a simple shape (e.g. a box)
-    box b 10 20 30 # creates a box
+    box b 10 20 30
     # ... or load it from a BRep file into a named variable
     restore myfile.brep b
     # display shape in the 3D view
