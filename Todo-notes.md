@@ -10,6 +10,8 @@ MSVC package related:
 * Interaction between static libs and external depends 
 * Make sure TKOpenGL works when using static libs
 * Test precompiled headers for packages that have many toolkit dependencies
+* Use multi core compilation by adding the /MD flag to speed up compilation
+* make cmake store binaries (DLL) into a single directory to allow unit test executable to be run easily
 
 Documentation:
 
