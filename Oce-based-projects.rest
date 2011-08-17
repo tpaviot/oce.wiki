@@ -1,5 +1,4 @@
-`FreeCAD <http://sourceforge.net/apps/mediawiki/free-cad/index.php?title=Main_Page>`_ // 
-`HeeksCAD <http://www.heeks.net/>`_ // 
+ `HeeksCAD <http://www.heeks.net/>`_ // 
 `PythonOCC <http://www.pythonocc.org/>`_ // 
 `IfcOpenShell <http://ifcopenshell.org/>`_ // 
 `Shapesmith <http://www.shapesmith.net/>`_ // 
