@@ -1,4 +1,4 @@
- `HeeksCAD <http://www.heeks.net/>`_ // 
+`HeeksCAD <http://www.heeks.net/>`_ // 
 `PythonOCC <http://www.pythonocc.org/>`_ // 
 `IfcOpenShell <http://ifcopenshell.org/>`_ // 
 `Shapesmith <http://www.shapesmith.net/>`_ // 
