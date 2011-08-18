@@ -1,13 +1,13 @@
 This page contains release notes for each version released. Please add notes of the current version on the top of the page.
 
 ### Version 0.5.0 - August 2011
-This released integrated OCCT 6.5.1, continued on the warning cleanup, and 
-fixed some bugs. This a ABI breaking release, due to the warning fixes 
+This release integrated OCCT 6.5.1, continued on the warning cleanup, and 
+fixed some bugs. This an ABI breaking release, due to the warning fixes 
 and the new OCCT version. 
 Programs compiled with OCCT 6.5.1 will compile untouched with OCE 0.5.0
 
  *   OCCT 6.5.1 : aligned to the lasted OpenCascade Tecnology release, 
-     while mantaining all the patches previously applyed.
+     while mantaining all the patches previously applied.
  
  *   Breaking changes : to allow the removal of many compiler warnings, we 
      did some breaking changes in some of the headers, mainly related to the 
@@ -17,7 +17,7 @@ Programs compiled with OCCT 6.5.1 will compile untouched with OCE 0.5.0
      cleaned up some functions. Some cppcheck warnings were also fixed.
      
  *   Added TBB support in memory allocation : OCE builds compiled with the 
-     TBB option on will benefit from it's multithreaded memory allocator.
+     TBB option on will benefit from its multithreaded memory allocator.
     
  *   Bug fixes : some bugs were spotted during the cleanup process, and 
      were fixed and reported. Other bugs were noticed from the forum and
