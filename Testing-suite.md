@@ -1,6 +1,6 @@
 The OCE testing suite is powered by CMake/CTest/CDash.
 
-### Running the testsuite?
+### Running the testsuite
 From the cmake-gui frontend, check OCE_TESTING, or alternatively:
 
 then
@@ -54,13 +54,11 @@ Total Test time (real) =   0.68 sec
 You can then check that all tests pass, or if any of the test fail.
 
 ### Code coverage
-CTest provides a nice feature called 'code coverage'. It tells which lines or the OCE library were executed by the testing suite. It can then allows to figure out 'holes' in the testing suite, and new tests to develop in order to fill in blanks.
-For that, just
+CTest provides a nice feature called 'code coverage'. It tells which lines or the OCE library were executed by the testing suite. It can then allows to figure out 'holes' in the testing suite, and new tests to develop in order to fill in blanks. For that:
 <pre>$make ExperimentalCoverage</pre>
 
 ### Dynamic Analysis
-The use of CTest with a dynamic code analyzer enables going deeper into the test results, and study memory usage: potential memory leks, memory leaks etc.
-In order to us this feature, you must have either Valgrind ([[http://valgrind.org/]]) or (TODO: which other software?) installed. Then:
+The use of CTest with a dynamic code analyzer enables going deeper into the test results, and study memory usage: potential memory leaks, confirmed memory leaks etc. In order to use this feature, you must have either Valgrind ([[http://valgrind.org/]]) or (TODO: which other software?) installed. Then:
 <pre>$make ExperimentalMemCheck</pre>
 You should get an output like this:
 <pre>
