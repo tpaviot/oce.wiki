@@ -14,6 +14,7 @@ Welcome to the OCE wiki!
 * [[Todo Notes]] Generic notes on what needs to be analyzed or implemented
 * How to manage a [[Release Cycle]]
 * Some useful draw commands : [[Draw Basilar Commands]]
+* Running the [[Testing suite]]
 
 ## Other OpenCASCADE related resources
 
