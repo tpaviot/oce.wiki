@@ -115,3 +115,6 @@ Built target ExperimentalMemCheck
 One of another useful CTest feature is that you can share your test results with other developers. This dashboard is managed by CDash. CDash is reponsible for gathering the tests/coverage/dynamic analysis results, formatting them, and upload them to a webserver so that they can be browsed.
 The OCE team registered an free account at myCDash.org: [[http://my.cdash.org/index.php?project=OCE]]. To upload your results to this webpage, nothing easier:
 <pre>$ make ExperimentalSubmit</pre>
+
+### References
+Official CMake/CTest wiki : [[http://www.vtk.org/Wiki/CMake_Testing_With_CTest]]
