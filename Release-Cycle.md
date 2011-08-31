@@ -23,3 +23,4 @@
 * Remove tag for release candidates, they are not very useful; deleting remote tags is not straightforward with git (because most people think that this should not be allowed), one can run for instance `git push github :refs/tags/OCE-0.3.0-rc1`  
 To avoid problems it may be appropriate to delete the local tag too, with `git tag -d OCE-0.3.0-rc1`
 * Close the _meta issue_; normally all other issues affected on this milestone have already been closed, so this is the last one and this milestone is automatically closed. It cannot be reopened.
+* Bump version number to the next development version at the top of `CMakeLists.txt`
