@@ -1,11 +1,11 @@
 This page contains release notes for each version released. Please add notes of the current version on the top of the page.
 
 ### Version 0.6.0 - September 2011
- *  Cmake 2.8 is explicitly required to build OCE
+ *  Cmake 2.8 is explicitly required to build OCE.
 
  *  Removed many X11 dependencies. Now it is possible to build a large 
    part of OCE (with the exception of visualisation) without depending on X11
-   (using OCE_DISABLE_X11 option)
+   (using OCE_DISABLE_X11 option).
  
  *  Cmake support : Cmake users will be able to correctly find
     OCE using FIND_PACKAGE(OCE). Several examples are added to show how to use
@@ -17,15 +17,15 @@ This page contains release notes for each version released. Please add notes of 
 
  *  Tests : integrated gtest 1.6.0 and added other unit tests, which helped 
     in fixing
-    some bugs. Added MSVC support to the testsuite
+    some bugs. Added MSVC support to the testsuite.
     
- * Win32/MSVC improvements:
+ *  Win32/MSVC improvements:
     * Enabled configuration files in Win32 platforms
     * Plugins and TKOpenGL are correctly found in debug builds 
     
- * TKOpenGL works when building static libraries 
+ *  TKOpenGL works when building static libraries.
   
- *   Modify tcl scripts to not require $env(CASROOT)
+ *  Modify tcl scripts to not require $env(CASROOT).
 
  *  Many small changes, bug fixes and warning removals.
     - Improvements to OSD_Process::SystemDate()
