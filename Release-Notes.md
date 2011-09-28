@@ -1,15 +1,15 @@
 This page contains release notes for each version released. Please add notes of the current version on the top of the page.
 
-### Version 0.6.0 - October 2011
- *  Cmake 2.8 is required to build OCE
+### Version 0.6.0 - September 2011
+ *  Cmake 2.8 is explicitly required to build OCE
 
- *  Removed many X11 dependencies. Now it is possible to build a big 
-   part OCE (with the exception of visualisation) without depending on X11
+ *  Removed many X11 dependencies. Now it is possible to build a large 
+   part of OCE (with the exception of visualisation) without depending on X11
    (using OCE_DISABLE_X11 option)
  
  *  Cmake support : Cmake users will be able to correctly find
-    OCE using FIND_PACKAGE(OCE). An example was added on how to use
-    this in end-user programs.
+    OCE using FIND_PACKAGE(OCE). Several examples are added to show how to use
+    it in end-user programs.
     It is now possible to detect/request single toolkits.
    
  *  Packaging : change installation paths; we do no more install files at 
@@ -27,10 +27,10 @@ This page contains release notes for each version released. Please add notes of 
   
  *   Modify tcl scripts to not require $env(CASROOT)
 
- *  Many small changes,bug fixes and warning removals.
+ *  Many small changes, bug fixes and warning removals.
     - Improvements to OSD_Process::SystemDate()
     - TKernel : add dependency against -ldl.
-    - Bugfix : Work around a cmake bug that prevented build in 
+    - Bugfix : Work around a cmake bug that prevented building 
      Win64+MSVC+static libs
     - Bugfix : add missing include in BRepBlend_BlendTool.lxx.
     - Bugfix : fix mismatch new/delete in Standard_Failure.cxx
@@ -44,13 +44,12 @@ This page contains release notes for each version released. Please add notes of 
     - eliminate bad cast by copying to local variable  
     - use localtime_r if available
     - Do not redefine memmove as an alias for memcpy
-    - Workaround GCC (< 4.4) bugs in gp_Mat and gp_XYZ + other 
-      gp_Mat/gp_Mat2d/gp_XY fixes
-    - Let HashCode call HashCode(Standard_Address,Standard_Integer)
+    - Workaround GCC (< 4.3) bugs in gp_Mat, gp_XYZ, gp_Mat2d and gp_XY.
+    - Fix HashCode, it could segault when MMGT_OPT is not set to 1. 
 
 Users who contributed to this release:
     Denis Barbier, Thomas Paviot, Hugues Delorme, QbProg,
-    Matthew Dempsky, Massimo Del Fedele,
+    Matthew Dempsky, Massimo Del Fedele
 
 ### Version 0.5.0 - August 2011
 This release integrated OCCT 6.5.1, continued on the warning cleanup, and 
