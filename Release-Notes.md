@@ -1,5 +1,57 @@
 This page contains release notes for each version released. Please add notes of the current version on the top of the page.
 
+### Version 0.6.0 - October 2011
+ *  Cmake 2.8 is required to build OCE
+
+ *  Removed many X11 dependencies. Now it is possible to build a big 
+   part OCE (with the exception of visualisation) without depending on X11
+   (using OCE_DISABLE_X11 option)
+ 
+ *  Cmake support : Cmake users will be able to correctly find
+    OCE using FIND_PACKAGE(OCE). An example was added on how to use
+    this in end-user programs.
+    It is now possible to detect/request single toolkits.
+   
+ *  Packaging : change installation paths; we do no more install files at 
+    the same location as OpenCascade, but adopted more standard paths.
+
+ *  Tests : integrated gtest 1.6.0 and added other unit tests, which helped 
+    in fixing
+    some bugs. Added MSVC support to the testsuite
+    
+ * Win32/MSVC improvements:
+    * Enabled configuration files in Win32 platforms
+    * Plugins and TKOpenGL are correctly found in debug builds 
+    
+ * TKOpenGL works when building static libraries 
+  
+ *   Modify tcl scripts to not require $env(CASROOT)
+
+ *  Many small changes,bug fixes and warning removals.
+    - Improvements to OSD_Process::SystemDate()
+    - TKernel : add dependency against -ldl.
+    - Bugfix : Work around a cmake bug that prevented build in 
+     Win64+MSVC+static libs
+    - Bugfix : add missing include in BRepBlend_BlendTool.lxx.
+    - Bugfix : fix mismatch new/delete in Standard_Failure.cxx
+    - Fixed compiler warnings in OpenGl_TextureBox.cxx
+    - Whitespace cleanup
+    - In module TKOpenGL, fixed the two remaining GCC warnings of the form :
+      "comparison between ‘enum texStatus’ and ‘enum texDataStatus’"
+    - Added missing include in BRepBlend_BlendTool.lxx
+    - Fix capitalization of include file
+    - pass NULL for timezone pointer to gettimeofday()
+    - eliminate bad cast by copying to local variable  
+    - use localtime_r if available
+    - Do not redefine memmove as an alias for memcpy
+    - Workaround GCC (< 4.4) bugs in gp_Mat and gp_XYZ + other 
+      gp_Mat/gp_Mat2d/gp_XY fixes
+    - Let HashCode call HashCode(Standard_Address,Standard_Integer)
+
+Users who contributed to this release:
+    Denis Barbier, Thomas Paviot, Hugues Delorme, QbProg,
+    Matthew Dempsky, Massimo Del Fedele,
+
 ### Version 0.5.0 - August 2011
 This release integrated OCCT 6.5.1, continued on the warning cleanup, and 
 fixed some bugs. This an ABI breaking release, due to the warning fixes 
