@@ -15,6 +15,7 @@ Welcome to the OCE wiki!
 * How to manage a [[Release Cycle]]
 * Some useful draw commands : [[Draw Basilar Commands]]
 * Running the [[Testing suite]]
+* Discussions about [[Long term goals]]
 
 ## Other OpenCASCADE related resources
 
