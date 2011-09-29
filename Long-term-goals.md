@@ -32,5 +32,11 @@ On this page, we discuss goals we would like to achieve, to help us prioritize t
 * Rationale: we want to get rid of all environment variables (they can still be used as fallback though).  Resource path can be specified by compiling; this is acceptable on Unix, but not on Windows.  We want a more flexible solution.
 * C++ difficulty: medium
 * Impact on OCE code: low
-* Impact on 3rd party code: low
+* Impact on 3rd party code: null?
+
+### Forbid C++ implicit conversions
+* Rationale:
+* C++ difficulty: low
+* Impact on OCE code: high
+* Impact on 3rd party code: medium
 
