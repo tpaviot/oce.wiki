@@ -51,3 +51,8 @@ On this page, we discuss goals we would like to achieve, to help us prioritize t
 * C++ difficulty : high
 * Impact on OCE code : high
 * Impact on 3rd party code : null?
+
+### Add ACIS Sat import/export support
+* Rationale : ACIS, used in AutoCad, is one of the most used modeling kernel; there's no open source importer for OpenCascade
+ACIS SAT format is well documented, so it should not be impossible to write an importer for OCE.
+That would IMHO boost OCE usage allowing exchanges of 3d models with AutoCad.
