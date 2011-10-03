@@ -40,7 +40,7 @@ On this page, we discuss goals we would like to achieve, to help us prioritize t
 * Impact on OCE code: high
 * Impact on 3rd party code: medium
 
-### Extend OCE with a tesselation
+### Make tessellation data easily accesible to 3rd party viz. libs
 * Rationale : OpenGL builtin OCE renderer suffers from many drawbacks. It relies on a poor OpenGl implementation compared to dedicated visualization/rendering libraries. It should be easier to be able to export a tesselation from OCE to 3rd part rendering tools (libraries such as Vtk, Coin, or programs such as povray, Blender etc.). So far, tesselation algorithm used by OCE in the STL exporter or to feed the OpenGl pipe produces big triangle meshes. An interesting addon would be to implement a mesh reduction algorithm on top of the OCE mesher in order to generate lightweight tesselations (very useful for big models visualization, or lightweight clients like smartphones or internet browser via WebGL). These 2 features (tesselation+mesh reduction) could be integrated into a new TKTesselation toolkit.
 * C++ difficulty : medium
 * Impact on OCE code : null
