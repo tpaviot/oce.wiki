@@ -33,6 +33,9 @@ This page contains release notes for each version released. Please add notes of 
 * Some additional GCC warning removals
 * Other minor fixes
 
+Users who contributed to this release:
+     Denis Barbier,He Yuqi,Jerome Robert,QbProg,Thomas Paviot
+
 ### Version 0.6.0 - September 2011
  *  Cmake 2.8 is explicitly required to build OCE.
 
