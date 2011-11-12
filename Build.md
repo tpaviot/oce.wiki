@@ -1,5 +1,7 @@
 Sources have been successfully built on Windows, Mac and Linux platforms.
 
+**WARNING: This page is outdated and does not cover current build system**
+
 ## Windows
 
 Projects for Visual and Borland can be found in the `adm` subdirectory.
