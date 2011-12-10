@@ -1,7 +1,8 @@
 This page contains release notes for each version released. Please add notes of the current version on the top of the page.
 
-### Versione 0.8.0 - December 2011
-* Added many more tests 
+### Version 0.8.0 - December 2011
+
+* Added more unit tests 
 * Modifications needed for correct building of oce under WOK
 * Removed deprecated bcc32 project files
 * bcc32 and bcc xe edition support
