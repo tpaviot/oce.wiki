@@ -6,3 +6,4 @@ For instance, here are direct links to latest [OCE-0.8.0.zip](https://github.com
 Here are links to external OCE precompiled binaries.  These binaries are not provided by us, so please report any problem to their provider
 
 * [Debian](http://packages.debian.org/source/sid/oce)
+* [Ubuntu PPA](https://launchpad.net/~sebastien-ramage/+archive/ppa) for Maverick/Natty/Oneiric
