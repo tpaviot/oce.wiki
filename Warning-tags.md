@@ -1,5 +1,8 @@
 Always put a tag describing the warning, using one from the list below (or add a new one).  All tags are prefixed by `[warning-fix]` in order to make clear that those commits are related to compiler warning fixes. 
 
+`[warning-fix][ambiguous-else]`  
+Fixes warnings like : suggest explicit braces to avoid ambiguous ‘else’
+***
 `[warning-fix][assignment-in-conditional-expression]`  
 Fixes warnings like : assignment in conditional expression  
 ***
