@@ -32,11 +32,15 @@ myColladaWriter.Write(aShape, "15_cylinder_head.dae");
 ![text](http://tpaviot.github.com/oce/img/cylinder-sketchup-screenshot-osx.png)
 
 ## Status
-So far, the COLLADA exporter only exports a triangular mesh with normals for a single shape.
+So far, the COLLADA exporter only exports a triangular mesh with normals for a single shape. The exporter comes as a new OCE Toolkit, named TKCOLLADA, that was obtained from a copy/paste of the TKSTL toolkit before being modified. The developments are currently in an experimental phase: the code is in a very early stage, docstrings from the STL toolkit ware not modified, the C++ code still need optimization as well as refactoring maybe. These first experiments aim at studying the feasibility of such an impoter/exporter.
+
+The first experiments show that:
+* computing time might be high for some complexe geometries (a few minutes for the cylinder head),
+* the generated DAE file (XML formatted) is quite big: the mesh has to be reduced in order to embed a lightweight tesselation into the XML representation.
 
 ## TODO/Plans
 
-* Use LDOM as an XML exporter
+* Use LDOM to handle XML elements
 * Add support for multiple shapes (TopoDS_Compound)
 * Update the CDL files
 * Enable passing an AIS_Shape
