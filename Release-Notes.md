@@ -1,5 +1,67 @@
 This page contains release notes for each version released. Please add notes of the current version on the top of the page.
 
+### Version 0.10.0 - Juny 2012
+
+* Upgraded to OCCT 6.5.3 
+
+* Improved compiler support for the new OCCT version
+  - Fix build failures on Alpha
+  - bcc v5.6.4 port (builder 6)
+  - mingw64 linux build
+  - OSX OpenGL Support
+  - gcc 4.7
+
+* Many cppcheck, clang and msvc warning fixes  
+
+* Build system and packaging fixes and improvements
+
+* Bugfix: Fix memory leak in OSD_FontMgr.cxx
+
+* Bugfix: Points swapped in BRepExtrema_DistanceSS
+
+Users who contributed to this release:
+  Denis Barbier, Fotios Sioutis, Jerome Robert,
+  QbProg, Thomas Paviot.
+
+
+### Version 0.9.1 - January 2012
+
+This is a bugfix release.
+
+* Fixed regressions in the TKOpenGl toolkit.
+
+### Version 0.9.0 - January 2012 
+
+* Upgraded to OCCT 6.5.2
+
+* Added support for CMake uninstall feature. make uninstall is now possible
+
+* Many cppcheck QA and gcc warning fixes
+
+* bugfixes: Standard_Error is not raised in Poly_CoherentTriangulation.cxx,
+  out of bound error in XCAFPrs/XCAFPrs_AISObject.cxx, many else clause
+  applies to the wrong statement, std::streamsize replacement for int in
+  std::streambuf::xsputn.
+
+* Added support for Standard_Time in OCE to make OCE changes portable to 
+  WOK system.
+
+* Many fixes and CMake support for embarcadero compilers (v6.20 and up)
+
+* Let a mingw64 TKernel works in Wine
+
+* Compile and run tests only if the needed components have been compiled
+
+* Fixed TBB support in debug/msvc
+
+* Geom_BSplineCurve.cxx: Add explicit exception message in case of error
+
+* Other compilation and build fixes
+
+Users who contributed to this release:
+  Denis Barbier, Davy Wouters, Fotios Sioutis, Jerome Robert,
+  Massimo Del Fedele, Simon Floery, Thomas Paviot.
+
 ### Version 0.8.0 - December 2011
 
 * Added more unit tests 
