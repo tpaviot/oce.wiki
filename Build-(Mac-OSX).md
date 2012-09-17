@@ -136,5 +136,6 @@ Then it has been installed to your user folder.
 If you open up a fresh terminal, than just type in the following:
 
 ```sh
+cd OCE
 ls
 ```
