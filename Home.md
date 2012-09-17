@@ -3,6 +3,7 @@ Welcome to the OCE wiki!
 ## Pages on this wiki
 * [[Download]]
 * [[Build]]
+* [[Build (Mac OSX)]]
 * [[Contribute]]
 * [[Roadmap]]
 * [[Release Notes]]
