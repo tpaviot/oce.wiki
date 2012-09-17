@@ -34,7 +34,7 @@ make install/strip
 
 ## Build OCE on Mac OSX
 
-You can read the tutorial [here](https://github.com/tpaviot/oce/wiki/Build%20(Mac%20OSX)).
+You can read the tutorial here: https://github.com/tpaviot/oce/wiki/Build%20(Mac%20OSX)
 
 ## List of available options
 
