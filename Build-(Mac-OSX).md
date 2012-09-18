@@ -35,12 +35,18 @@ You can download it from [here](http://www.cmake.org/cmake/resources/software.ht
 
 X11 under Mountain Lion "changed" to Xquartz. Probably it is not installed by default, but it is easy to check it. Just go to your 'Application' folder and start the X11 app. If X11/Xquartz is not installed than it will install automatically!
 
-* Installing FTGL
+* Installing FTGL (OpenGL Font Rendering Library)
 
 The easiest way to get FTGL on your Mac is by downloading [MacPorts](http://www.macports.org/install.php) for example. After you installed MacPorts write the following to the terminal:
 
 ```sh
 sudo port install ftgl
+```
+
+If you want to avoid MacPorts, you can compile it manually. Download the source from [ftgl Sourceforge](http://sourceforge.net/projects/ftgl/) and call
+
+```sh
+./configure && make && sudo make install
 ```
 
 * Download the latest OCE and extract it.
