@@ -33,7 +33,7 @@ You can download it from [here](http://www.cmake.org/cmake/resources/software.ht
 
 * You need to have X11/Xquartz
 
-X11 under Mountain Lion "changed" to Xquartz. Probably it is not installed by default, but it is easy to check it. Just go to your 'Application' folder and start the X11 app. If X11/Xquartz is not installed than it will install automatically!
+X11 under Mountain Lion "changed" to Xquartz. Probably it is not installed by default, but it is easy to check it. Just go to your 'Application/Utilities' folder and start the X11 app. If X11/Xquartz is not installed than it will install automatically!
 
 * Installing FTGL (OpenGL Font Rendering Library)
 
