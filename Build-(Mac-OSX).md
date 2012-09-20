@@ -43,7 +43,7 @@ The easiest way to get FTGL on your Mac is by downloading [MacPorts](http://www.
 sudo port install ftgl
 ```
 
-If you want to avoid MacPorts, you can compile it manually. Download the source from [ftgl Sourceforge](http://sourceforge.net/projects/ftgl/) and call
+If you want to avoid MacPorts, you can compile it manually. Download the source from [ftgl Sourceforge](http://sourceforge.net/projects/ftgl/) and call: _(after you donwloaded the code extract it, open up a terminal, than go to the directory with the cd command - you can read about the cd command in the installing phase - and last run the beneath commands)_
 
 ```sh
 ./configure && make && sudo make install
