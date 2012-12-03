@@ -1,5 +1,25 @@
 This page contains release notes for each version released. Please add notes of the current version on the top of the page.
 
+### Version 0.11.0 - December 2012 (preliminary)
+
+* Upgraded to OCCT 6.5.4
+
+* Build system improvements and additions
+  * added support for Visual C++ 2012
+  * mingw32 compatibility fixes
+  * mingw64 support for Kernel and Modeling 
+  * fixes for static build configuration
+  * support for GCC precompiled headers
+  * build fix for ubuntu 12.10 
+  * wrapped new module TKQADraw
+  * various RPATH fixes for unix systems
+  
+* Many bug and warning fixes detected by static analisys and compilers
+
+Users who contributed to this release:
+   Denis Barbier, Johannes Obermayr, Massimo Del Fedele, QbProg,
+   Thomas Paviot,salajkav-dlubalcz
+
 ### Version 0.10.0 - Juny 2012
 
 * Upgraded to OCCT 6.5.3 
