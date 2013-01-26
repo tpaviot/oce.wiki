@@ -49,6 +49,13 @@ If you want to avoid MacPorts, you can compile it manually. Download the source 
 ./configure && make && sudo make install
 ```
 
+if you are using brew ( instead of MacPort), you can install ftgl this way:
+```sh
+brew install ftgl
+```
+
+
+
 * Download the latest OCE and extract it.
 
 When this tutorial was written the latest OCE was 'OCE-0.9.0.tar.gz'
