@@ -8,6 +8,7 @@ Welcome to the OCE wiki!
 * [[Roadmap]]
 * [[Release Notes]]
 * [[OCE based projects]]  
+* [[Screenshots]]
 
 ## Developer related informations
 * [[Warning Tags]] to be used when fixing warnings
