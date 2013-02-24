@@ -27,3 +27,69 @@ When a developer believes that her branch is ready to be merged into master, she
 Hopefully after a few days several developers have given their opinion and your branch will be processed.  Of course, all developers are encouraged to review branches of other developers.
 
 After the merge , update the Release Notes page in the Wiki, adding a descriptive entry of the work done in the branch.
+
+## Integrating upstream patches
+
+OCCT git server provides a public web interface, which allows cherry-picking patches.  In order to credit original author, we want to import patches with original metadata as much as possible.  This will also help when upgrading OCCT version, because we will then knoow that this patch can be dropped because it had already been applied upstream.
+Here are guidelines to do it right.  As an example, we want to apply
+ http://git.dev.opencascade.org/gitweb/?p=occt.git;a=commit;h=4fe5661
+
+First of all, click on the `patch` link to download this commit.  Other links (like `raw`) may not work as expected, so take care to take this one.  It will download a file called `occt.git-4fe56619213b38f852e55d0cff034b0ee9a5bfc4.patch`.
+We can now try to apply it.
+```
+git am occt.git-4fe56619213b38f852e55d0cff034b0ee9a5bfc4.patch
+```
+It is likely that it will fail due to conflicts, here is the (truncated) output:
+```
+Applying: 0023243: Adapt OpenGL viewer for using in Cocoa applications on Mac OS X
+warning: src/InterfaceGraphic/FILES has type 100644, expected 100755
+error: src/InterfaceGraphic/InterfaceGraphic.hxx: does not exist in index
+warning: src/OpenGl/EXTERNLIB has type 100644, expected 100755
+warning: src/OpenGl/FILES has type 100644, expected 100755
+error: src/OpenGl/OpenGl_Context.hxx: does not exist in index
+error: patch failed: src/OpenGl/OpenGl_Display.cxx:28
+error: src/OpenGl/OpenGl_Display.cxx: patch does not apply
+[...]
+Patch failed at 0001 0023243: Adapt OpenGL viewer for using in Cocoa applications on Mac OS X
+When you have resolved this problem run "git am --resolved".
+If you would prefer to skip this patch, instead run "git am --skip".
+To restore the original branch and stop patching run "git am --abort".
+```
+There are different issues here:
+ * File permissions do not match, but this is only a warning, it is harmless.
+ * Header files are missing, this is because we moved them into `inc/` directory.
+ * Some files cannot be patched because of conflicting changes.
+ * Current git state is very similar to the situation when an interactive rebase fails, we have to either abort the current operation, or help git to proceed. We can try to fix things, and as a last resort run `git am --abort` if applying this patch is too difficult.
+
+Here is a script file on Unix to solve the 2nd problem.
+```
+sed -i -e 's,^\\(---\\|+++\\) \\(.*\\)/src/.*/\\([^/]*.[ghl]xx\\),\\1 \\2/inc/\\3,' \
+    occt.git-4fe56619213b38f852e55d0cff034b0ee9a5bfc4.patch
+```
+Now we can apply the patch by hand:
+```
+git apply --ignore-whitespace --reject \
+    occt.git-4fe56619213b38f852e55d0cff034b0ee9a5bfc4.patch
+```
+As the patch fails, the index file is not updated.  We must not forget to add new files:
+```
+git add inc/Cocoa_LocalPool.hxx inc/Cocoa_Window.hxx \
+        inc/InterfaceGraphic_Cocoa.hxx src/Cocoa/    \
+        src/OpenGl/OpenGl_Context_1.mm src/OpenGl/OpenGl_Window_1.mm \
+        src/ViewerTest/EXTERNLIB src/ViewerTest/ViewerTest_ViewerCommands_1.mm
+```
+
+Now `git status` displays a list of `*.rej` files:
+```
+#   src/OpenGl/OpenGl_Display.cxx.rej
+#   src/OpenGl/OpenGl_Display_1.cxx.rej
+#   src/OpenGl/OpenGl_Workspace_2.cxx.rej
+#   src/TKService/EXTERNLIB.rej
+#   src/ViewerTest/ViewerTest_ViewerCommands.cxx.rej
+```
+These files contain the chunks which could not be applied.  One has to apply them by hand.
+When all changes are performed, we can update index and make a commit:
+```
+git add -u
+git am -r
+```
