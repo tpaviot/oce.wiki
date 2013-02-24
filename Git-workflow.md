@@ -93,3 +93,28 @@ When all changes are performed, we can update index and make a commit:
 git add -u
 git am -r
 ```
+
+## Merging a new OCCT release
+
+As said in the previous section, we do not use OCCT git server.  In order to track our changes, they are transformed into patchsets, and managed within the `OCCT-patches` branch.  For instance, if the last OCCT release is 6.5.3, patches are refreshed from time to time by running these commands:
+```
+git checkout OCCT-patches
+cp -a patches ../
+git checkout official
+QUILT_PATCHES=patches-653 quilt push -a
+git add --all
+git commit -m wip 
+git diff HEAD master
+```
+If there are changes, new patches are written until `HEAD` and `master` are the same.
+Then patches are committed back into the `OCCT-patches` branch:
+```
+git reset --hard official/6.5.3
+git checkout OCCT-patches
+rm -rf patches
+mv ../patches .
+git add patches
+git commit
+```
+
+When there is a new OCCT release, it is first unpacked into the `official` branch and tagged.  Then previous patches are applied.  Quilt stops when a patch does not apply cleanly.  This patch is then either upgraded dropped, if it has been merged upstream.  When all patches are applied, all changes are stored into the git index, and a new commit is added to the `master` branch with this index.
