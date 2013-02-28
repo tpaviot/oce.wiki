@@ -88,7 +88,7 @@ Now `git status` displays a list of `*.rej` files:
 #   src/ViewerTest/ViewerTest_ViewerCommands.cxx.rej
 ```
 These files contain the chunks which could not be applied.  One has to apply them by hand.
-When all changes are performed, we can update index and make a commit:
+For instance, to fix `src/TKService/EXTERNLIB`, we first read the `.rej` file, then go to [OCCT gitweb interface](http://git.dev.opencascade.org/gitweb/?p=occt.git;a=commit;h=4fe5661) and click on the [diff](http://git.dev.opencascade.org/gitweb/?p=occt.git;a=blobdiff;f=src/TKService/EXTERNLIB;h=7268b17;hp=f363a3d;hb=4fe56619213;hpb=352ffd7) link right to this file.  It shows that three lines of text are added, these are the same as in the `.rej` file, but the file on OCCT git repository has an extra line at the end, this is why the patch could not be applied automatically.  We copy the three lines into `src/TKService/EXTERNLIB` at the right place, then remove `src/TKService/EXTERNLIB.rej`.  When all changes are performed, we can update index and make a commit:
 ```
 git add -u
 git am -r
