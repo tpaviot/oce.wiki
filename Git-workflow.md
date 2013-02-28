@@ -34,7 +34,7 @@ OCCT git server provides a public web interface, which allows cherry-picking pat
 Here are guidelines to do it right.  As an example, we want to apply
  http://git.dev.opencascade.org/gitweb/?p=occt.git;a=commit;h=4fe5661
 
-First of all, click on the `patch` link to download this commit.  Other links (like `raw`) may not work as expected, so take care to take this one.  It will download a file called `occt.git-4fe56619213b38f852e55d0cff034b0ee9a5bfc4.patch`.
+First of all, go to the URL above and click on the [patch](http://git.dev.opencascade.org/gitweb/?p=occt.git;a=patch;h=4fe5661) link to download this commit.  Other links (like `raw`) may not work as expected, so take care to take this one.  It will download a file called `occt.git-4fe56619213b38f852e55d0cff034b0ee9a5bfc4.patch`.
 We can now try to apply it.
 ```
 git am occt.git-4fe56619213b38f852e55d0cff034b0ee9a5bfc4.patch
