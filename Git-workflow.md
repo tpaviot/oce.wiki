@@ -93,6 +93,22 @@ For instance, to fix `src/TKService/EXTERNLIB`, we first read the `.rej` file, t
 git add -u
 git am -r
 ```
+Author and commit message are now the same as in OCCT git repository.  We want to edit this commit message to explain what we did.  Run
+```
+git commit --amend
+```
+and prepend `[OCCT]` on the first line, to clearly show that this patch comes from OCCT git repository.  And at the end, it is better to document which changes were needed in order to apply this patch, for instance add at the end:
+```
+   Cherry-picked from
+     http://git.dev.opencascade.org/gitweb/?p=occt.git;a=commit;h=4fe5661
+   Conflicts resolved in the following files:
+     src/OpenGl/OpenGl_Display.cxx
+     src/OpenGl/OpenGl_Display_1.cxx
+     src/OpenGl/OpenGl_Workspace_2.cxx
+     src/TKService/EXTERNLIB
+     src/ViewerTest/ViewerTest_ViewerCommands.cxx
+```
+with extra indentation to distinguish from original commit message.
 
 ## Merging a new OCCT release
 
