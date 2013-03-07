@@ -1,6 +1,8 @@
-* OCE 0.12 - planned on ???
+* OCE 0.12 - released on March, 7th 2013
 
 * OCE 0.11.0 - released on December, 9th 2012
+
+* OCE 0.10 - released on June, 8th 2012
 
 * OCE 0.9.1 - released on February, 3rd 2012  
 Fix regression introduced in 0.9.0
