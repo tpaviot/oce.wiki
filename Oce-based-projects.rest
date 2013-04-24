@@ -3,6 +3,7 @@
 `PythonOCC <http://www.pythonocc.org/>`_ // 
 `IfcOpenShell <http://ifcopenshell.org/>`_ // 
 `Shapesmith <http://www.shapesmith.net/>`_ // 
+`OCCmodel an other python wrapper <https://github.com/tenko/occmodel/>`_ //
 
 The projects below use OpenCascade and may be adapted to use OCE:
 
