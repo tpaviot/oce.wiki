@@ -1,20 +1,85 @@
 This page contains release notes for each version released. Please add notes of the current version on the top of the page.
 
-### Version 0.11.0 - December 2012 (preliminary)
+### Version 0.13 - September 2013 (preliminary draft)
+
+This version is not binary compatible with OCE 0.12, OCE_ABI_SOVERSION
+was incremented.
+
+* Upgraded to OCCT 6.6.0
+
+* Fix handling of paths containing non-ASCII characters in DRAWEXE.
+
+* Define Standard_Boolean as a bool, and no more as a Standard_Integer
+  as is done in OCCT.
+
+* Make myFMMgr member of Standard_MMgrFactory class private, it does not
+  have to be public.
+
+* Build system improvements and additions
+  - Fix build failures on Hurd, mingw-w64 and Mac OSX 10.5.
+  - Fix build with gcc when using -std=c++11 flag.
+  - Fix build failures with Borland compiler.
+  - Move duplicate header files from inc/ into src/.
+  - Build QADraw module only if OCE_TESTING is set.
+  - Improve bundle usage to allow running tests.
+  - Reorganize top-level source directory: move *.bat and *.sh scripts
+    into a scripts/ directory, and move CMake files into adm/cmake/config/.
+  - Add a CMake option to allow building TKService without font support,
+    if visualization is not needed.
+  - Let CMake GUI display OCE_BUILD_TYPE as a combo box.
+
+* Several warning fixes detected by static analysis and compilers
+
+Users who contributed to this release:
+   Thomas Paviot, QbProg, Jake, Fotios Sioutis, Denis Barbier, David Sankel
+
+
+### Version 0.12 - March 2013
+
+This version is not binary compatible with OCE 0.11.x, OCE_ABI_SOVERSION
+was incremented.
+
+* Build system improvements and additions
+  - oce-win-bundle is improved to allow integration into superprojects.
+    Structure of the bundle has also been modified, all libraries are now
+    put into the bin directory.
+  - installation paths are written into a separate file so that only few
+    files have to be recompiled when changing installation path.
+
+* Backport upstream changes to provide a native Cocoa interface on OSX.
+
+* Backport geometry bugfixes from upstream.
+
+* When face normal cannot be computed during meshing, a loop was performed
+  until machine precision is reached.  Limit the number of iterations to
+  avoid very slow meshing on such surfaces.
+
+* Make boolean operations faster.
+
+* On non-Windows, FreeImagePlus library is unused, only FreeImage functions
+  are called.  Link against this library to avoid errors on Fedora.
+
+Users who contributed to this release: Fotis Sioutis, QbProg, Denis Barbier,
+Jerome Robert, Conrad Poelman, Thomas Paviot, rainman110, Richard Shaw
+
+
+### Version 0.11.0 - December 2012
+
+This version is not binary compatible with OCE 0.10.x, OCE_ABI_SOVERSION
+was incremented.
 
 * Upgraded to OCCT 6.5.4
 
 * Build system improvements and additions
-  * added support for Visual C++ 2012
-  * mingw32 compatibility fixes
-  * mingw64 support for Kernel and Modeling 
-  * fixes for static build configuration
-  * support for GCC precompiled headers
-  * build fix for ubuntu 12.10 
-  * wrapped new module TKQADraw
-  * various RPATH fixes for unix systems
+  - added support for Visual C++ 2012
+  - mingw32 compatibility fixes
+  - mingw64 support for Kernel and Modeling
+  - fixes for static build configuration
+  - support for GCC precompiled headers
+  - wrapped new module TKQADraw
+  - various RPATH fixes for unix systems
   
-* Many bug and warning fixes detected by static analisys and compilers
+* Many bug and warning fixes detected by static analysis and compilers
 
 Users who contributed to this release:
    Denis Barbier, Johannes Obermayr, Massimo Del Fedele, QbProg,
