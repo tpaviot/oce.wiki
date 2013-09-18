@@ -10,18 +10,6 @@ On this page, we discuss goals we would like to achieve, to help us prioritize t
 
 ## Under discussion
 
-### Replace OCC containers by templated ones
-* Rationale: 
-* C++ difficulty: high
-* Impact on OCE code: high
-* Impact on 3rd party code: high, unless we find a compatible solution
-
-### Replace OCC handles by smart pointers
-* Rationale:
-* C++ difficulty: medium
-* Impact on OCE code: high
-* Impact on 3rd party code: high, unless we find a compatible solution
-
 ### Proper deallocation of OCC resources when unloaded
 * Rationale:
 * C++ difficulty: high, and high risks of conflicts with OCCT changes with respect to multithreading
@@ -65,3 +53,17 @@ That would IMHO boost OCE usage allowing exchanges of 3d models with AutoCad.
 * C++ difficulty : medium ?
 * Impact on OCE code : null
 * Impact on 3rd party code : null
+
+## Items which are currently being worked on by OCCT developers
+
+### Replace OCC containers by templated ones
+* Rationale: 
+* C++ difficulty: high
+* Impact on OCE code: high
+* Impact on 3rd party code: high, unless we find a compatible solution
+
+### Replace OCC handles by smart pointers
+* Rationale:
+* C++ difficulty: medium
+* Impact on OCE code: high
+* Impact on 3rd party code: high, unless we find a compatible solution
