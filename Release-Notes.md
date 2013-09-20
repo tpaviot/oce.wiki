@@ -33,7 +33,6 @@ was incremented.
 Users who contributed to this release:
    Thomas Paviot, QbProg, Jake, Fotios Sioutis, Denis Barbier, David Sankel
 
-
 ### Version 0.12 - March 2013
 
 This version is not binary compatible with OCE 0.11.x, OCE_ABI_SOVERSION
@@ -62,8 +61,7 @@ was incremented.
 Users who contributed to this release: Fotis Sioutis, QbProg, Denis Barbier,
 Jerome Robert, Conrad Poelman, Thomas Paviot, rainman110, Richard Shaw
 
-
-### Version 0.11.0 - December 2012
+### Version 0.11 - December 2012
 
 This version is not binary compatible with OCE 0.10.x, OCE_ABI_SOVERSION
 was incremented.
@@ -85,7 +83,7 @@ Users who contributed to this release:
    Denis Barbier, Johannes Obermayr, Massimo Del Fedele, QbProg,
    Thomas Paviot,salajkav-dlubalcz
 
-### Version 0.10.0 - Juny 2012
+### Version 0.10 - Juny 2012
 
 * Upgraded to OCCT 6.5.3 
 
