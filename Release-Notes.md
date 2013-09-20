@@ -31,7 +31,7 @@ was incremented.
 * Several warning fixes detected by static analysis and compilers
 
 Users who contributed to this release:
-   Thomas Paviot, QbProg, Jake, Fotios Sioutis, Denis Barbier, David Sankel
+  Thomas Paviot, QbProg, Jake, Fotios Sioutis, Denis Barbier, David Sankel
 
 ### Version 0.12 - March 2013
 
@@ -58,8 +58,9 @@ was incremented.
 * On non-Windows, FreeImagePlus library is unused, only FreeImage functions
   are called.  Link against this library to avoid errors on Fedora.
 
-Users who contributed to this release: Fotis Sioutis, QbProg, Denis Barbier,
-Jerome Robert, Conrad Poelman, Thomas Paviot, rainman110, Richard Shaw
+Users who contributed to this release:
+  Fotis Sioutis, QbProg, Denis Barbier, Jerome Robert, Conrad Poelman,
+  Thomas Paviot, rainman110, Richard Shaw
 
 ### Version 0.11 - December 2012
 
@@ -76,14 +77,17 @@ was incremented.
   - support for GCC precompiled headers
   - wrapped new module TKQADraw
   - various RPATH fixes for unix systems
-  
+
 * Many bug and warning fixes detected by static analysis and compilers
 
 Users who contributed to this release:
-   Denis Barbier, Johannes Obermayr, Massimo Del Fedele, QbProg,
-   Thomas Paviot,salajkav-dlubalcz
+  Denis Barbier, Johannes Obermayr, Massimo Del Fedele, QbProg,
+  Thomas Paviot, salajkav-dlubalcz
 
-### Version 0.10 - Juny 2012
+### Version 0.10 - June 2012
+
+This version is not binary compatible with OCE 0.9.x, OCE_ABI_SOVERSION 
+was incremented.
 
 * Upgraded to OCCT 6.5.3 
 
@@ -106,14 +110,13 @@ Users who contributed to this release:
   Denis Barbier, Fotios Sioutis, Jerome Robert,
   QbProg, Thomas Paviot.
 
-
 ### Version 0.9.1 - January 2012
 
 This is a bugfix release.
 
 * Fixed regressions in the TKOpenGl toolkit.
 
-### Version 0.9.0 - January 2012 
+### Version 0.9.0 - January 2012
 
 * Upgraded to OCCT 6.5.2
 
@@ -166,7 +169,7 @@ Users who contributed to this release:
 * Add few missing resource files (UnitsAPI support)
 
 Users who contributed to this release:
-     Denis Barbier,Fotios Sioutis,Thomas Paviot,QbProg
+  Denis Barbier,Fotios Sioutis,Thomas Paviot,QbProg
 
 ### Version 0.7.0 - October 2011
 
@@ -202,7 +205,7 @@ Users who contributed to this release:
 * Other minor fixes
 
 Users who contributed to this release:
-     Denis Barbier,He Yuqi,Jerome Robert,QbProg,Thomas Paviot
+  Denis Barbier,He Yuqi,Jerome Robert,QbProg,Thomas Paviot
 
 ### Version 0.6.0 - September 2011
  *  Cmake 2.8 is explicitly required to build OCE.
@@ -252,8 +255,8 @@ Users who contributed to this release:
     - Fix HashCode, it could segault when MMGT_OPT is not set to 1. 
 
 Users who contributed to this release:
-    Denis Barbier, Thomas Paviot, Hugues Delorme, QbProg,
-    Matthew Dempsky, Massimo Del Fedele
+  Denis Barbier, Thomas Paviot, Hugues Delorme, QbProg,
+  Matthew Dempsky, Massimo Del Fedele
 
 ### Version 0.5.0 - August 2011
 This release integrated OCCT 6.5.1, continued on the warning cleanup, and 
@@ -310,5 +313,5 @@ This release focused on improving code quality and the cmake build system.
      install tree (related to Linux and MacOsX)
 
 Users who contributed to this release:
-     Thomas Paviot , Mark Pictor, Muellni,Denis Barbier, Hugh Sorby, QbProg
+  Thomas Paviot , Mark Pictor, Muellni,Denis Barbier, Hugh Sorby, QbProg
 ***
