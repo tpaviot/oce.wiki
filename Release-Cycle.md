@@ -17,6 +17,7 @@
 ## Release
 
 * Update the `NEWS` file.  For instance, run `git log --name-status --reverse OCE-0.3.0..HEAD` to display commits merged since 0.3.0 has been released
+* Check version numbers in `CMakeLists.txt`: `OCE_VERSION_DEVEL` must be empty, and `OCE_ABI_SOVERSION` must have been bumped if there are incompatible changes since the last official release
 * Add the final tag, and push it with `git push --tags origin`; in order to check that no other changes are pushed, run `git push --dry-run --tags origin` first
 * Edit the [[Download]] page and update direct links to sources
 * Send an email to the `oce-dev` mailing list
