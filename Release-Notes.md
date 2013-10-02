@@ -1,6 +1,6 @@
 This page contains release notes for each version released. Please add notes of the current version on the top of the page.
 
-### Version 0.13 - September 2013 (preliminary draft)
+### Version 0.13 - September 2013
 
 This version is not binary compatible with OCE 0.12, OCE_ABI_SOVERSION
 was incremented.
