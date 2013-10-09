@@ -2,7 +2,7 @@ Sources have been successfully built on Windows, Mac and Linux platforms, with d
 
 You must install [CMake](http://www.cmake.org/), at least version 2.6.  CMake also comes with a graphical user interface, you may want to use it if you are not familiar with CMake.
 
-## With CMake graphical user insterface (any OS)
+## With CMake graphical user interface (any OS)
 
 1. Select the directory containing OCE source code
 
