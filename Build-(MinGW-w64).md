@@ -27,7 +27,7 @@ Start CMake and complete the following steps:
 * Configure
 * Select the directory of your oce-win-bundle clone with OCE_BUNDLE_ROOT_PATH
 * Select your required build type (RELEASE,DEBUG..)
-* Configure
+* Configure (and no entries should be red afterwards..)
 * and Generate.
 
 ### Run MSYS and make
