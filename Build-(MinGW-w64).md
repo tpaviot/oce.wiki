@@ -3,7 +3,7 @@ The build process of OCE (with Visualisation) under Windows 64bit will be explai
 ### Prerequisites
 The following prerequisites must be installed/downloaded:
 * Download MinGW-w64 Mingw-builds Project online Installer from http://mingw-w64.sourceforge.net/download.php#mingw-builds and install it into a path that contains no spaces and add the /bin directory of your MinGW installation to your system's PATH-Variable
-* Download MSYS as packaged by mingw-builds project http://sourceforge.net/projects/mingwbuilds/files/external-binary-packages/ and install it into a path that contains no spaces
+* Download MSYS as packaged by mingw-builds project from http://sourceforge.net/projects/mingwbuilds/files/external-binary-packages/ and install it into a path that contains no spaces
 * Install CMake http://www.cmake.org
 * Obtain a local copy of the current or desired version of the OCE repository 
 * Clone Oce-Win-Bundle into its own directory to obtain the FreeImage, FreeType and gl2ps libraries: https://github.com/QbProg/
