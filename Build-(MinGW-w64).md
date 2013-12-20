@@ -1,5 +1,3 @@
-**Note: So far this only works in a development branch and will not work on master branch until pulled. This Note will be removed when the modifications for MinGW-w64 have been merged into master**
-
 To build OCE with Visualisation under Windows 64bit, the process will be explained using the MinGW-w64/MSYS toolchain. It has been tested successfully with the Mingw-builds release of MinGW-w64. It provides a convenient installer, and SEH exceptions and POSIX Threads have been selected and successfully compiled so far. We will use this configuration as a basis for our explanation. Other builds and options might work, but are untested.
 
 ### Prerequisites
