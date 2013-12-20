@@ -39,4 +39,3 @@ Compilation is now running. It can take several hours, depending on your machine
 * run _make install_
 
 If you want to compile as DEBUG, you might have to compile twice, once as RELEASE and once as DEBUG to obtain the required release and debug libraries.
- 
