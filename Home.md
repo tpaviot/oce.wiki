@@ -4,6 +4,7 @@ Welcome to the OCE wiki!
 * [[Download]]
 * [[Build]]
 * [[Build (Mac OSX)]]
+* [[Build (MinGW w64)]]
 * [[Contribute]]
 * [[Roadmap]]
 * [[Release Notes]]
