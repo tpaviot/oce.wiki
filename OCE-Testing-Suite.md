@@ -1,9 +1,7 @@
 The OCE testing suite is powered by CMake/CTest/CDash.
 
 ### Running the testsuite
-From the cmake-gui frontend, check OCE_TESTING, or alternatively:
-
-then
+From the cmake-gui frontend, check OCE_TESTING, then
 <pre>$make</pre> as usual to build the project.
 To run the tests, just enter:
 <pre>$make test</pre>
