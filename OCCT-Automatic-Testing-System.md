@@ -46,8 +46,7 @@ In the report, there are links to detailed output, so that one can read the erro
 
 ### Debugging
 By default, tests are run in parallel.  One can specify the number of parallel tasks by editing `DrawLaunchTests.draw`; for instance to run tests sequentially, replace `testgrid` by `testgrid -parallel 1`.  This is the first thing to try in order to see if errors come from parallel execution.
-It is also possible to run only a subset of tests by specifying group in `DrawLaunchTests.draw`
+It is also possible to run only a group of tests in `DrawLaunchTests.draw`:
 <pre>
-testgrid bugs
-testgrid demo
+testgrid demo samples
 </pre>
