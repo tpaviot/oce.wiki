@@ -66,11 +66,4 @@ In order to run a single test, the command `testgrid` must be replaced by `test`
 <pre>
 test bugs fclasses bug7287_5
 </pre>
-But test result is then only printed to console, no log file is written in the results directory. 
-
-If you want to run several tests, you will have to specify the output directory, otherwise commands may write output into different build results.  The `-overwrite` flag is then mandatory, because by default tests are run only if output directory does not exist.  For instance, one can create a `DrawLaunchTests.draw` file containing:
-<pre>
-testgrid -outdir test_foo            -parallel 1 bugs caf
-testgrid -outdir test_foo -overwrite -parallel 1 bugs fclasses
-testgrid -outdir test_foo -overwrite -parallel 1 demo
-</pre>
+But test result is then only printed to console, no log file is written in the results directory.
