@@ -14,7 +14,7 @@ testgrid
 return
 </pre>
 
-* DrawLaunchTests.cmake is a CMake script which runs <pre>DRAWEXE -f testgrid</pre> after setting several environment variables to tell DRAWEXE where to find libraries and resource files.
+* DrawLaunchTests.cmake is a CMake script which runs <pre>DRAWEXE -f DrawLaunchTests.draw</pre> after setting several environment variables to tell DRAWEXE where to find libraries and resource files.
 
 Invoking
 <pre>$ make occt-tests</pre>
