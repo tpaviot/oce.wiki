@@ -1,3 +1,9 @@
+* OCE 0.14.1 - released on January, 8th 2013
+
+* OCE 0.14 - released on December, 31th 2013
+
+* OCE 0.13 - released on September, 22nd 2013
+
 * OCE 0.12 - released on March, 7th 2013
 
 * OCE 0.11.0 - released on December, 9th 2012
