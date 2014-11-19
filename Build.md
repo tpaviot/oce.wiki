@@ -45,16 +45,10 @@ You can read the tutorial here: [[Build (Mac OSX)]]
   <th>Option</th> <th>Type</th> <th>Default</th> <th>Details</th>
 </tr>
 <tr>
-  <td>OCE_BUILD_SHARED_LIBS</td>
+  <td>OCE_BUILD_SHARED_LIB</td>
   <td>boolean</td>
   <td>ON</td>
   <td>When set, build shared libraries.  Otherwise, build static libraries.</td>
-</tr>
-<tr>
-  <td>OCE_BUILD_TYPE</td>
-  <td>string</td>
-  <td>Release</td>
-  <td>Select the desired configuration amongst usual CMake configurations (Debug, Release, RelWithDebInfo or MinSizeRel).</td>
 </tr>
 <tr>
   <td>OCE_INSTALL_PREFIX</td>
