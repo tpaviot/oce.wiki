@@ -49,7 +49,11 @@ Test project /Users/thomas/Devel/oce/cmake-build
 
 Total Test time (real) =   0.68 sec
 </pre>
-You can then check that all tests pass, or if any of the test fail.
+You can then check that all tests pass, or if any of the test fails.  In such a case, it may be handy to set <tt>CTEST_OUTPUT_ON_FAILURE=1</tt> to display error messages:
+<pre>
+$ CTEST_OUTPUT_ON_FAILURE=1 make test
+Running tests...
+</pre>
 
 ### Code coverage
 CTest provides a nice feature called 'code coverage'. It tells which lines or the OCE library were executed by the testing suite. It can then allows to figure out 'holes' in the testing suite, and new tests to develop in order to fill in blanks. For that:
