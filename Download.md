@@ -6,4 +6,4 @@ For instance, here are direct links to latest [OCE-0.16.1.zip](https://github.co
 Here are links to external OCE precompiled binaries.  These binaries are not provided by us, so please report any problem to their provider
 
 * [Debian](http://packages.debian.org/source/sid/oce)
-* [Ubuntu](http://ppa.launchpad.net/freecad-maintainers/oce-release/ubuntu) PPA for Utopic/Trusty/Saucy/Precise ppa:ppa:freecad-maintainers/oce-release
+* [Ubuntu](http://ppa.launchpad.net/freecad-maintainers/oce-release/ubuntu) PPA for Utopic/Trusty/Saucy/Precise ppa:freecad-maintainers/oce-release
