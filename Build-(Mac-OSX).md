@@ -1,6 +1,6 @@
 This is a small tutorial about how to build OCE sources on Mac OSX Mountain Lion but it should apply to older versions too. _(It is probably more detailed than most users need it, but you can never know.)_
 
-_Note_: OCE is now available in [Homebrew-science](https://github.com/Homebrew/homebrew-science). You can type `brew tap homebrew/science && brew install oce` into a `Terminal` in order to install it via [brew](http://brew.sh).
+_Note_: OCE is now available in [Homebrew-science](https://github.com/Homebrew/homebrew-science). You can type `brew tap brewsci/science && brew install oce` into a `Terminal` in order to install it via [brew](http://brew.sh).
 
 Before you start to build the OCE sources there are a couple things you need to check. Therefore the tutorial will be separated into two sections.
 
