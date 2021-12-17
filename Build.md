@@ -1,6 +1,6 @@
 Sources have been successfully built on Windows, Mac and Linux platforms, with different compilers.  If you have trouble, please let us know.
 
-You must install [CMake](http://www.cmake.org/), at least version 2.6.  CMake also comes with a graphical user interface, you may want to use it if you are not familiar with CMake.
+You must install [CMake](https://linkify.me/MsGoFvp), at least version 2.6.  CMake also comes with a graphical user interface, you may want to use it if you are not familiar with CMake.
 
 ## With CMake graphical user interface (any OS)
 
